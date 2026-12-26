@@ -1,0 +1,422 @@
+{
+  "name": "tonal-themes",
+  "displayName": "Tonal — Curated Color Themes",
+  "description": "A curated collection of dark, light, duotone, and architectural VS Code themes with optional bordered, split-chrome, and minimal syntax modes.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#111318",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azurecoders/tonal-themes"
+  },
+  "bugs": {
+    "url": "https://github.com/azurecoders/tonal-themes/issues"
+  },
+  "homepage": "https://github.com/azurecoders/tonal-themes#readme",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark-theme",
+    "light-theme",
+    "minimal",
+    "duotone",
+    "editorial",
+    "retro",
+    "aesthetic",
+    "tonal"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tonal Obsidian",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Obsidian.json"
+      },
+      {
+        "label": "Tonal Dracula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula.json"
+      },
+      {
+        "label": "Tonal Neon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Neon.json"
+      },
+      {
+        "label": "Tonal Ocean",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Ocean.json"
+      },
+      {
+        "label": "Tonal Emerald",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Emerald.json"
+      },
+      {
+        "label": "Tonal Sunset",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Sunset.json"
+      },
+      {
+        "label": "Tonal Mocha",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Mocha.json"
+      },
+      {
+        "label": "Tonal Carbon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Carbon.json"
+      },
+      {
+        "label": "Tonal TokyoNight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/TokyoNight.json"
+      },
+      {
+        "label": "Tonal OneDark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/OneDark.json"
+      },
+      {
+        "label": "Tonal Nord",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Nord.json"
+      },
+      {
+        "label": "Tonal Gruvbox",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Gruvbox.json"
+      },
+      {
+        "label": "Tonal RosePine",
+        "uiTheme": "vs-dark",
+        "path": "./themes/RosePine.json"
+      },
+      {
+        "label": "Tonal Monokai",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Monokai.json"
+      },
+      {
+        "label": "Tonal NightOwl",
+        "uiTheme": "vs-dark",
+        "path": "./themes/NightOwl.json"
+      },
+      {
+        "label": "Tonal Galaxy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Galaxy.json"
+      },
+      {
+        "label": "Tonal Cyber",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Cyber.json"
+      },
+      {
+        "label": "Tonal Cherry",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Cherry.json"
+      },
+      {
+        "label": "Tonal Gold",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Gold.json"
+      },
+      {
+        "label": "Tonal Arctic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Arctic.json"
+      },
+      {
+        "label": "Tonal Lava",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Lava.json"
+      },
+      {
+        "label": "Tonal Graphite",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Graphite.json"
+      },
+      {
+        "label": "Tonal Synthwave",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Synthwave.json"
+      },
+      {
+        "label": "Tonal Matrix",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Matrix.json"
+      },
+      {
+        "label": "Tonal Royal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Royal.json"
+      },
+      {
+        "label": "Tonal Aqua",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Aqua.json"
+      },
+      {
+        "label": "Tonal Candy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Candy.json"
+      },
+      {
+        "label": "Tonal Electric",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Electric.json"
+      },
+      {
+        "label": "Tonal Coffee",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Coffee.json"
+      },
+      {
+        "label": "Tonal Plum",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Plum.json"
+      },
+      {
+        "label": "Tonal Steel",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Steel.json"
+      },
+      {
+        "label": "Tonal Volcano",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Volcano.json"
+      },
+      {
+        "label": "Tonal Peacock",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Peacock.json"
+      },
+      {
+        "label": "Tonal Pastel",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pastel.json"
+      },
+      {
+        "label": "Tonal Kanagawa",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Kanagawa.json"
+      },
+      {
+        "label": "Tonal Everforest",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Everforest.json"
+      },
+      {
+        "label": "Tonal AyuMirage",
+        "uiTheme": "vs-dark",
+        "path": "./themes/AyuMirage.json"
+      },
+      {
+        "label": "Tonal SolarizedDark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/SolarizedDark.json"
+      },
+      {
+        "label": "Tonal Cobalt",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Cobalt.json"
+      },
+      {
+        "label": "Tonal Horizon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Horizon.json"
+      },
+      {
+        "label": "Tonal Palenight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Palenight.json"
+      },
+      {
+        "label": "Tonal Vesper",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Vesper.json"
+      },
+      {
+        "label": "Tonal Poimandres",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Poimandres.json"
+      },
+      {
+        "label": "Tonal Amethyst",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Amethyst.json"
+      },
+      {
+        "label": "Tonal Copper",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Copper.json"
+      },
+      {
+        "label": "Tonal Matcha",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Matcha.json"
+      },
+      {
+        "label": "Tonal Sakura",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Sakura.json"
+      },
+      {
+        "label": "Tonal Crimson",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Crimson.json"
+      },
+      {
+        "label": "Tonal Desert",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Desert.json"
+      },
+      {
+        "label": "Tonal Amber",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Amber.json"
+      },
+      {
+        "label": "Tonal Abyss",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Abyss.json"
+      },
+      {
+        "label": "Tonal Vapor",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Vapor.json"
+      },
+      {
+        "label": "Tonal Latte",
+        "uiTheme": "vs",
+        "path": "./themes/Latte.json"
+      },
+      {
+        "label": "Tonal Daylight",
+        "uiTheme": "vs",
+        "path": "./themes/Daylight.json"
+      },
+      {
+        "label": "Tonal Paper",
+        "uiTheme": "vs",
+        "path": "./themes/Paper.json"
+      },
+      {
+        "label": "Tonal RosePineDawn",
+        "uiTheme": "vs",
+        "path": "./themes/RosePineDawn.json"
+      },
+      {
+        "label": "Tonal SolarizedLight",
+        "uiTheme": "vs",
+        "path": "./themes/SolarizedLight.json"
+      },
+      {
+        "label": "Tonal GruvboxLight",
+        "uiTheme": "vs",
+        "path": "./themes/GruvboxLight.json"
+      },
+      {
+        "label": "Tonal Snow",
+        "uiTheme": "vs",
+        "path": "./themes/Snow.json"
+      },
+      {
+        "label": "Tonal SageLight",
+        "uiTheme": "vs",
+        "path": "./themes/SageLight.json"
+      },
+      {
+        "label": "Tonal Kintsugi",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Kintsugi.json"
+      },
+      {
+        "label": "Tonal SwissInk",
+        "uiTheme": "vs",
+        "path": "./themes/SwissInk.json"
+      },
+      {
+        "label": "Tonal Blueprint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Blueprint.json"
+      },
+      {
+        "label": "Tonal EInk",
+        "uiTheme": "vs",
+        "path": "./themes/EInk.json"
+      },
+      {
+        "label": "Tonal Oscilloscope",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Oscilloscope.json"
+      },
+      {
+        "label": "Tonal Dieter",
+        "uiTheme": "vs",
+        "path": "./themes/Dieter.json"
+      },
+      {
+        "label": "Tonal Cockpit",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Cockpit.json"
+      },
+      {
+        "label": "Tonal Cassette",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Cassette.json"
+      },
+      {
+        "label": "Tonal Terracotta",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Terracotta.json"
+      },
+      {
+        "label": "Tonal Porcelain",
+        "uiTheme": "vs",
+        "path": "./themes/Porcelain.json"
+      },
+      {
+        "label": "Tonal Saffron",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Saffron.json"
+      },
+      {
+        "label": "Tonal MossStone",
+        "uiTheme": "vs-dark",
+        "path": "./themes/MossStone.json"
+      },
+      {
+        "label": "Tonal VoltBrutal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/VoltBrutal.json"
+      },
+      {
+        "label": "Tonal KleinGallery",
+        "uiTheme": "vs",
+        "path": "./themes/KleinGallery.json"
+      },
+      {
+        "label": "Tonal VelvetNocturne",
+        "uiTheme": "vs-dark",
+        "path": "./themes/VelvetNocturne.json"
+      },
+      {
+        "label": "Tonal Biolume",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Biolume.json"
+      }
+    ]
+  }
+}

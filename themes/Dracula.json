@@ -1,0 +1,183 @@
+{
+  "name": "Tonal Dracula",
+  "type": "dark",
+  "colors": {
+    "focusBorder": "#bd93f980",
+    "foreground": "#f8f8f2",
+    "editor.background": "#282a36",
+    "editor.foreground": "#f8f8f2",
+    "editorCursor.foreground": "#bd93f9",
+    "editor.selectionBackground": "#bd93f940",
+    "editor.lineHighlightBackground": "#bd93f910",
+    "editorLineNumber.foreground": "#8390bd90",
+    "editorLineNumber.activeForeground": "#bd93f9",
+    "editorError.foreground": "#ff6e6e",
+    "sideBar.background": "#21222c",
+    "sideBar.foreground": "#f8f8f2",
+    "sideBar.border": "#00000000",
+    "activityBar.background": "#21222c",
+    "activityBar.foreground": "#bd93f9",
+    "activityBar.inactiveForeground": "#8390bd",
+    "activityBar.border": "#00000000",
+    "statusBar.background": "#21222c",
+    "statusBar.foreground": "#8390bd",
+    "statusBar.border": "#00000000",
+    "titleBar.activeBackground": "#21222c",
+    "titleBar.activeForeground": "#f8f8f2",
+    "titleBar.border": "#00000000",
+    "panel.background": "#21222c",
+    "panel.border": "#00000000",
+    "terminal.foreground": "#f8f8f2",
+    "editorGroupHeader.tabsBackground": "#21222c",
+    "editorGroup.border": "#00000000",
+    "tab.activeBackground": "#282a36",
+    "tab.activeForeground": "#f8f8f2",
+    "tab.inactiveBackground": "#21222c",
+    "tab.inactiveForeground": "#8390bd",
+    "tab.activeBorderTop": "#bd93f9",
+    "tab.border": "#00000000",
+    "list.activeSelectionBackground": "#bd93f930",
+    "list.activeSelectionForeground": "#f8f8f2",
+    "list.hoverBackground": "#bd93f918",
+    "input.background": "#282a36",
+    "input.foreground": "#f8f8f2",
+    "button.background": "#bd93f9",
+    "button.foreground": "#21222c",
+    "editorBracketHighlight.foreground1": "#bd93f9",
+    "editorBracketHighlight.foreground2": "#ff79c6",
+    "editorBracketHighlight.foreground3": "#8be9fd",
+    "editorBracketHighlight.foreground4": "#f1fa8c",
+    "editorGutter.addedBackground": "#f1fa8c",
+    "editorGutter.modifiedBackground": "#50fa7b",
+    "editorGutter.deletedBackground": "#ff6e6e",
+    "gitDecoration.modifiedResourceForeground": "#8be9fd",
+    "gitDecoration.untrackedResourceForeground": "#f1fa8c",
+    "gitDecoration.deletedResourceForeground": "#ff6e6e",
+    "badge.background": "#bd93f9",
+    "badge.foreground": "#21222c",
+    "terminal.ansiRed": "#ff6e6e",
+    "terminal.ansiGreen": "#f1fa8c",
+    "terminal.ansiYellow": "#8be9fd",
+    "terminal.ansiBlue": "#50fa7b",
+    "terminal.ansiMagenta": "#ff79c6",
+    "terminal.ansiCyan": "#bd93f9"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#8390bd",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#ff79c6"
+      }
+    },
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#f1fa8c"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#50fa7b"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#8be9fd"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#ffb86c"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#f8f8f2"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag"
+      ],
+      "settings": {
+        "foreground": "#ff79c6"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#8be9fd",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword.operator",
+        "punctuation.accessor"
+      ],
+      "settings": {
+        "foreground": "#bd93f9"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#50fa7b"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#ffb86c",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "#ff6e6e"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+.monaco-workbench .tab { border-radius: 8px 8px 0 0 !important; }
+.monaco-list-row, .monaco-button, .monaco-inputbox { border-radius: 6px !important; }
+.quick-input-widget, .suggest-widget, .monaco-hover { border-radius: 10px !important; overflow: hidden; }
