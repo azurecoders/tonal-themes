@@ -31,11 +31,6 @@
 
 ## Installation
 
-### From VS Code
-1. Open **Extensions** in VS Code (`Ctrl+Shift+X` / `Cmd+Shift+X`).
-2. Search for **Tonal — Curated Color Themes** and click **Install**.
-3. Open the theme picker (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`) and choose any **Tonal** variant.
-
 ### From a Packaged `.vsix`
 ```powershell
 code --install-extension tonal-themes-1.0.0.vsix
